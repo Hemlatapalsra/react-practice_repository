@@ -10,8 +10,6 @@ function App() {
 
   return (
     <div className="App">
-      <User name= "Hemlata" role="java Developer" onClick={showMessage}/>
-
     <Counter />
     </div>
   );
